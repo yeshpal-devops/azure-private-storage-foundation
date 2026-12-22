@@ -1,7 +1,10 @@
 # Azure Private Storage Foundation
 
-**Portfolio reference lab · standalone repository · sandbox only**
+![Private Azure Storage — reference architecture](docs/engineering-architecture.svg)
 
+[Engineering design notes](docs/engineering-notes.md) · [Repository files](https://github.com/yeshpal-devops/azure-private-storage-foundation)
+
+**Portfolio reference lab · standalone repository · sandbox only**
 
 A small, deployable reference architecture for a private Azure Blob workload. Designed as an isolated lab, not a claim of a live production deployment.
 
@@ -69,6 +72,8 @@ Status: infrastructure source and mock tests authored; Azure deployment has not 
 
 ## Repository layout
 
+- `docs/engineering-architecture.svg` — architecture visual.
+- `docs/engineering-notes.md` — design, boundaries and verification.
 - `main.tf`
 - `outputs.tf`
 - `tests/security.tftest.hcl`
